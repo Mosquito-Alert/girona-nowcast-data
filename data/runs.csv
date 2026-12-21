@@ -1,4 +1,2 @@
 started,outcome,days,first_day,last_day,note
-2026-12-21 08:29,issued,1,2026-12-15,2026-12-15,forecast pull failed: Open-Meteo: HTTP status 503: The service is overloaded
-2026-12-20 09:11,issued,2,2026-12-13,2026-12-14,""
-2026-12-19 10:04,issued,711,2025-01-01,2026-12-12,""
+2026-12-21 10:00,issued,714,2025-01-01,2026-12-15,"Re-issued from 1 January 2025 for the whole province: Barcelona's smart-trap model at each of the province's weather cells, averaged over the built-up area in each, in place of the weather of Girona city alone."
