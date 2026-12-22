@@ -5,9 +5,9 @@
   "years": [2025, 2026],
   "first_day": "2025-01-01",
   "last_day": "2026-12-15",
-  "provisional": ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"],
+  "provisional": ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"],
   "model": "barcelona",
-  "issue_date": "2026-12-21",
+  "issue_date": "2026-12-22",
   "asof": "2026-12-15",
   "held": "an hour's temperature beyond those the model was fitted on, taken at its nearest"
 }

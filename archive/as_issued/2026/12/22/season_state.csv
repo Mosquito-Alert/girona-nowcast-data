@@ -1,0 +1,2 @@
+year,first_day,last_day,days,complete,provisional,basis,started,start,start_expected,ended,end,end_expected,floor,peak,peak_date,threshold
+2026,2026-01-01,2026-12-15,349,TRUE,FALSE,issued,TRUE,2026-04-17,,TRUE,2026-11-14,,0.000993741355862641,1.01568279152035,2026-08-18,0.102462646372311
