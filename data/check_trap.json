@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "at the Marimurtra Botanical Garden in Blanes",
+    "ca": "del Jardí Botànic Marimurtra, a Blanes",
+    "es": "del Jardín Botánico Marimurtra, en Blanes"
+  },
+  "class": "Aedes female",
+  "cell": "pfa2955fca13e",
+  "cell_lat": 41.7,
+  "cell_lon": 2.8,
+  "level": 2.42,
+  "level_q025": 2.14,
+  "level_q975": 2.74,
+  "fit": "negative binomial",
+  "years": {
+    "2026": {
+      "weeks": 47,
+      "caught": 379,
+      "rho": 0.879
+    }
+  },
+  "first_day": "2026-01-17",
+  "last_day": "2026-12-14",
+  "days": 332,
+  "last_event_utc": "2026-12-15 16:32",
+  "issue_date": "2026-12-22",
+  "asof": "2026-12-15"
+}
