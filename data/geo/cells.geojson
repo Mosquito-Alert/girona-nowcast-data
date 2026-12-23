@@ -1,6 +1,7 @@
 {
 "type": "FeatureCollection",
-"name": "girona",
+"name": "cells",
+"xy_coordinate_resolution": 1e-05,
 "features": [
 { "type": "Feature", "properties": { "cell": "p9be05351aef9", "latitude": 41.7, "longitude": 2.5, "sea": false }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.45, 41.65 ], [ 2.55, 41.65 ], [ 2.55, 41.75 ], [ 2.45, 41.75 ], [ 2.45, 41.65 ] ] ] } },
 { "type": "Feature", "properties": { "cell": "p62436384d043", "latitude": 41.7, "longitude": 2.6, "sea": false }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.55, 41.65 ], [ 2.65, 41.65 ], [ 2.65, 41.75 ], [ 2.55, 41.75 ], [ 2.55, 41.65 ] ] ] } },
