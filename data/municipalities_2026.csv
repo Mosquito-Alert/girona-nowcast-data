@@ -1,0 +1,222 @@
+muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,status,presence_mean,presence_q05,presence_q95,presence_all_mean,presence_all_q05,presence_all_q95,reports,few_reports,few_participants
+170010,Agullana,Alt Empordà,2026,TRUE,,,status,established,0.346,0.0592,0.781,0.0472,0.00354,0.177,0,TRUE,FALSE
+170025,Aiguaviva,Gironès,2026,TRUE,2019,2019,both,established,0.28,0.125,0.491,0.0492,0.0173,0.0999,1,TRUE,TRUE
+170031,Albanyà,Alt Empordà,2026,TRUE,,,status,established,0.428,0.126,0.799,0.0632,0.00697,0.204,0,TRUE,FALSE
+170046,Albons,Baix Empordà,2026,TRUE,,,status,established,0.423,0.12,0.767,0.0669,0.0115,0.176,0,TRUE,FALSE
+170059,el Far d'Empordà,Alt Empordà,2026,TRUE,2017,2017,both,established,0.16,0.0393,0.348,0.0238,0.00481,0.0594,0,TRUE,FALSE
+170062,Alp,Cerdanya,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+170078,Amer,Selva,2026,TRUE,,,status,established,0.286,0.081,0.568,0.0377,0.00614,0.0967,0,TRUE,FALSE
+170084,Anglès,Selva,2026,TRUE,,2025,both,established,0.31,0.0829,0.61,0.0478,0.00826,0.127,1,TRUE,TRUE
+170097,Arbúcies,Selva,2026,TRUE,2018,2018,both,established,0.28,0.182,0.385,0.0281,0.015,0.0464,14,FALSE,FALSE
+170101,Argelaguer,Garrotxa,2026,TRUE,2024,2024,both,established,0.405,0.168,0.682,0.068,0.0171,0.16,1,TRUE,TRUE
+170118,l'Armentera,Alt Empordà,2026,TRUE,2016,2016,both,established,0.375,0.119,0.693,0.0535,0.0139,0.12,0,TRUE,FALSE
+170123,Avinyonet de Puigventós,Alt Empordà,2026,TRUE,,,status,established,0.375,0.0959,0.721,0.042,0.00659,0.112,0,TRUE,FALSE
+170139,Begur,Baix Empordà,2026,TRUE,2014,2014,both,established,0.404,0.271,0.538,0.0987,0.0633,0.137,15,FALSE,FALSE
+170144,la Vajol,Alt Empordà,2026,TRUE,,,status,established,0.368,0.0779,0.737,0.0622,0.00587,0.193,0,TRUE,FALSE
+170157,Banyoles,Pla de l'Estany,2026,TRUE,2014,2014,both,established,0.212,0.0956,0.358,0.0816,0.0355,0.141,18,FALSE,FALSE
+170160,Bàscara,Alt Empordà,2026,TRUE,2017,2017,both,established,0.404,0.203,0.65,0.0577,0.0189,0.123,3,TRUE,TRUE
+170182,Bellcaire d'Empordà,Baix Empordà,2026,TRUE,,,status,established,0.414,0.119,0.769,0.0468,0.00705,0.144,0,TRUE,FALSE
+170195,Besalú,Garrotxa,2026,TRUE,2015,2015,both,established,0.797,0.65,0.907,0.341,0.213,0.485,14,FALSE,FALSE
+170209,Bescanó,Gironès,2026,TRUE,2016,2016,both,established,0.418,0.262,0.576,0.055,0.0283,0.0915,5,TRUE,FALSE
+170216,Beuda,Garrotxa,2026,TRUE,,,status,established,0.431,0.117,0.793,0.084,0.01,0.255,0,TRUE,FALSE
+170221,la Bisbal d'Empordà,Baix Empordà,2026,TRUE,2014,2014,both,established,0.261,0.149,0.404,0.0355,0.0185,0.0601,7,TRUE,FALSE
+170237,Blanes,Selva,2026,TRUE,2014,2014,both,established,0.244,0.186,0.313,0.0817,0.0609,0.106,190,FALSE,FALSE
+170242,Bolvir,Cerdanya,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+170255,Bordils,Gironès,2026,TRUE,2020,2020,both,established,0.431,0.255,0.608,0.0868,0.0418,0.144,3,TRUE,FALSE
+170268,Borrassà,Alt Empordà,2026,TRUE,2020,2020,both,established,0.372,0.134,0.65,0.0577,0.0144,0.133,1,TRUE,TRUE
+170274,Breda,Selva,2026,TRUE,2015,2015,both,established,0.398,0.255,0.553,0.0952,0.0568,0.141,8,TRUE,FALSE
+170280,Brunyola i Sant Martí Sapresa,Selva,2026,TRUE,,,status,established,0.215,0.0417,0.499,0.026,0.00322,0.0775,0,TRUE,FALSE
+170293,Boadella i les Escaules,Alt Empordà,2026,TRUE,2023,2023,both,established,0.47,0.177,0.786,0.0672,0.0109,0.183,1,TRUE,TRUE
+170307,Cabanes,Alt Empordà,2026,TRUE,,,status,established,0.25,0.045,0.56,0.0338,0.00414,0.0982,0,TRUE,FALSE
+170314,Cabanelles,Alt Empordà,2026,TRUE,2024,2024,both,established,0.5,0.223,0.786,0.0861,0.0187,0.22,2,TRUE,TRUE
+170329,Cadaqués,Alt Empordà,2026,TRUE,2018,2018,both,established,0.231,0.0994,0.406,0.0217,0.00802,0.044,5,TRUE,FALSE
+170335,Caldes de Malavella,Selva,2026,TRUE,2014,2014,both,established,0.141,0.0779,0.216,0.0189,0.0102,0.0298,6,TRUE,FALSE
+170340,Calonge i Sant Antoni,Baix Empordà,2026,TRUE,2014,2014,both,established,0.358,0.248,0.478,0.0829,0.0556,0.116,40,FALSE,FALSE
+170353,Camós,Pla de l'Estany,2026,TRUE,,,status,established,0.403,0.113,0.778,0.0646,0.00862,0.192,0,TRUE,FALSE
+170366,Campdevànol,Ripollès,2026,TRUE,,,status,introduced,0.486,0.147,0.824,0.105,0.0124,0.309,0,TRUE,FALSE
+170372,Campelles,Ripollès,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+170388,Campllong,Gironès,2026,TRUE,,,status,established,0.363,0.0916,0.724,0.0721,0.0121,0.201,0,TRUE,FALSE
+170391,Camprodon,Ripollès,2026,TRUE,,,status,introduced,0.513,0.183,0.83,0.121,0.017,0.324,0,TRUE,FALSE
+170405,Canet d'Adri,Gironès,2026,TRUE,2020,2020,both,established,0.595,0.293,0.846,0.108,0.0251,0.252,1,TRUE,TRUE
+170412,Cantallops,Alt Empordà,2026,TRUE,,,status,established,0.366,0.0748,0.738,0.0393,0.00342,0.124,0,TRUE,FALSE
+170427,Capmany,Alt Empordà,2026,TRUE,2025,2025,both,established,0.302,0.102,0.592,0.0319,0.00689,0.081,1,TRUE,TRUE
+170433,Queralbs,Ripollès,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+170448,Cassà de la Selva,Gironès,2026,TRUE,2020,2020,both,established,0.572,0.476,0.669,0.103,0.0727,0.139,30,FALSE,FALSE
+170464,Castellfollit de la Roca,Garrotxa,2026,TRUE,,,status,established,0.495,0.142,0.857,0.19,0.0417,0.447,0,TRUE,FALSE
+170470,Castelló d'Empúries,Alt Empordà,2026,TRUE,2014,2014,both,established,0.204,0.108,0.317,0.0386,0.0193,0.0628,12,FALSE,FALSE
+170486,"Castell d'Aro, Platja d'Aro i s'Agaró",Baix Empordà,2026,TRUE,2014,2014,both,established,0.183,0.107,0.277,0.06,0.0344,0.0914,15,FALSE,FALSE
+170499,Celrà,Gironès,2026,TRUE,2016,2016,both,established,0.836,0.791,0.871,0.342,0.285,0.399,391,FALSE,TRUE
+170502,Cervià de Ter,Gironès,2026,TRUE,2023,2023,both,established,0.71,0.431,0.922,0.188,0.0512,0.418,1,TRUE,TRUE
+170519,Cistella,Alt Empordà,2026,TRUE,,,status,established,0.395,0.0925,0.731,0.0505,0.00492,0.137,0,TRUE,FALSE
+170524,Siurana,Alt Empordà,2026,TRUE,,,status,established,0.256,0.0494,0.58,0.0307,0.00364,0.0904,0,TRUE,FALSE
+170545,Colera,Alt Empordà,2026,TRUE,2015,2015,both,established,0.504,0.29,0.719,0.0466,0.0166,0.0946,6,TRUE,FALSE
+170558,Colomers,Baix Empordà,2026,TRUE,2019,2019,both,established,0.51,0.215,0.785,0.0673,0.0162,0.157,1,TRUE,TRUE
+170561,Cornellà del Terri,Pla de l'Estany,2026,TRUE,2015,2015,both,established,0.472,0.298,0.67,0.0866,0.0413,0.158,13,FALSE,FALSE
+170577,Corçà,Baix Empordà,2026,TRUE,,,status,established,0.426,0.135,0.752,0.071,0.0135,0.179,0,TRUE,FALSE
+170583,Crespià,Pla de l'Estany,2026,TRUE,,,status,established,0.425,0.113,0.821,0.0782,0.00883,0.261,0,TRUE,FALSE
+170600,Darnius,Alt Empordà,2026,TRUE,,,status,established,0.353,0.0975,0.708,0.038,0.00469,0.126,0,TRUE,FALSE
+170617,Das,Cerdanya,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+170622,l'Escala,Alt Empordà,2026,TRUE,2015,2015,both,established,0.306,0.188,0.458,0.109,0.0656,0.166,27,FALSE,FALSE
+170638,Espinelves,Osona,2026,TRUE,,,status,introduced,0.26,0.0557,0.591,0.0391,0.00465,0.125,0,TRUE,FALSE
+170643,Espolla,Alt Empordà,2026,TRUE,,,status,established,0.349,0.0784,0.703,0.0343,0.00323,0.111,0,TRUE,FALSE
+170656,Esponellà,Pla de l'Estany,2026,TRUE,2018,2018,both,established,0.635,0.374,0.85,0.119,0.0387,0.248,5,TRUE,TRUE
+170669,Figueres,Alt Empordà,2026,TRUE,2014,2014,both,established,0.0669,0.0318,0.113,0.0209,0.00985,0.0357,10,FALSE,FALSE
+170675,Flaçà,Gironès,2026,TRUE,2017,2017,both,established,0.643,0.449,0.815,0.134,0.0598,0.241,3,TRUE,TRUE
+170681,Foixà,Baix Empordà,2026,TRUE,,,status,established,0.514,0.182,0.836,0.0777,0.0122,0.222,0,TRUE,FALSE
+170694,Fontanals de Cerdanya,Cerdanya,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+170708,Fontanilles,Baix Empordà,2026,TRUE,2015,2015,both,established,0.403,0.122,0.729,0.0462,0.00741,0.123,0,TRUE,FALSE
+170715,Fontcoberta,Pla de l'Estany,2026,TRUE,,,status,established,0.429,0.145,0.774,0.0719,0.0137,0.198,0,TRUE,FALSE
+170736,Fornells de la Selva,Gironès,2026,TRUE,2015,2015,both,established,0.496,0.364,0.622,0.13,0.0839,0.183,12,FALSE,FALSE
+170741,Fortià,Alt Empordà,2026,TRUE,2023,2023,both,established,0.361,0.136,0.624,0.0391,0.0102,0.0842,1,TRUE,TRUE
+170754,Garrigàs,Alt Empordà,2026,TRUE,,,status,established,0.339,0.1,0.654,0.0417,0.00663,0.114,0,TRUE,FALSE
+170767,Garrigoles,Baix Empordà,2026,TRUE,,,status,established,0.49,0.188,0.813,0.0599,0.0108,0.169,0,TRUE,FALSE
+170773,Garriguella,Alt Empordà,2026,TRUE,2023,2023,both,established,0.404,0.152,0.691,0.0383,0.00842,0.0896,1,TRUE,TRUE
+170789,Ger,Cerdanya,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+170792,Girona,Gironès,2026,TRUE,2014,2014,both,established,0.399,0.329,0.472,0.138,0.111,0.167,300,FALSE,FALSE
+170806,Gombrèn,Ripollès,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+170813,Gualta,Baix Empordà,2026,TRUE,2021,2021,both,established,0.276,0.106,0.515,0.0618,0.0197,0.13,1,TRUE,TRUE
+170828,Guils de Cerdanya,Cerdanya,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+170834,Hostalric,Selva,2026,TRUE,2020,2020,both,established,0.339,0.218,0.48,0.122,0.0735,0.183,12,FALSE,FALSE
+170849,Isòvol,Cerdanya,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+170852,Jafre,Baix Empordà,2026,TRUE,2020,2020,both,established,0.56,0.251,0.842,0.104,0.0241,0.242,1,TRUE,TRUE
+170865,la Jonquera,Alt Empordà,2026,TRUE,,,status,established,0.262,0.0465,0.595,0.0437,0.00443,0.141,0,TRUE,FALSE
+170871,Juià,Gironès,2026,TRUE,,,status,established,0.45,0.139,0.766,0.0752,0.0118,0.19,0,TRUE,FALSE
+170887,Lladó,Alt Empordà,2026,TRUE,2016,2016,both,established,0.388,0.111,0.751,0.058,0.00815,0.176,0,TRUE,FALSE
+170890,Llagostera,Gironès,2026,TRUE,2019,2019,both,established,0.217,0.104,0.346,0.0173,0.0073,0.0303,2,TRUE,TRUE
+170904,Llambilles,Gironès,2026,TRUE,,,status,established,0.447,0.136,0.768,0.0632,0.00978,0.163,0,TRUE,FALSE
+170911,Llanars,Ripollès,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+170926,Llançà,Alt Empordà,2026,TRUE,2015,2015,both,established,0.31,0.165,0.49,0.0375,0.0178,0.067,11,FALSE,FALSE
+170932,Llers,Alt Empordà,2026,TRUE,,,status,established,0.29,0.0788,0.625,0.039,0.00647,0.118,0,TRUE,FALSE
+170947,Llívia,Cerdanya,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+170950,Lloret de Mar,Selva,2026,TRUE,2014,2014,both,established,0.218,0.152,0.289,0.0459,0.0314,0.0619,51,FALSE,FALSE
+170963,les Llosses,Ripollès,2026,TRUE,,,status,introduced,0.434,0.139,0.781,0.0861,0.011,0.247,0,TRUE,FALSE
+170979,Madremanya,Gironès,2026,TRUE,,,status,established,0.485,0.18,0.799,0.0709,0.0123,0.19,0,TRUE,FALSE
+170985,Maià de Montcal,Garrotxa,2026,TRUE,,,status,established,0.45,0.158,0.805,0.0734,0.012,0.221,0,TRUE,FALSE
+170998,Meranges,Cerdanya,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+171002,Masarac i Vilarnadal,Alt Empordà,2026,TRUE,,,status,established,0.275,0.0635,0.583,0.0317,0.00435,0.0917,0,TRUE,FALSE
+171019,Massanes,Selva,2026,TRUE,,,status,established,0.284,0.0641,0.572,0.0362,0.00542,0.0966,0,TRUE,FALSE
+171024,Maçanet de Cabrenys,Alt Empordà,2026,TRUE,2021,2021,both,established,0.595,0.273,0.876,0.0931,0.0152,0.25,1,TRUE,TRUE
+171030,Maçanet de la Selva,Selva,2026,TRUE,2016,2016,both,established,0.226,0.118,0.356,0.0353,0.0172,0.0596,4,TRUE,FALSE
+171058,Mieres,Garrotxa,2026,TRUE,2019,2019,both,established,0.465,0.2,0.753,0.0756,0.0167,0.188,1,TRUE,TRUE
+171061,Mollet de Peralada,Alt Empordà,2026,TRUE,,,status,established,0.296,0.0622,0.603,0.0279,0.00333,0.0775,0,TRUE,FALSE
+171077,Molló,Ripollès,2026,TRUE,,,status,established,0.548,0.159,0.898,0.123,0.0108,0.378,0,TRUE,FALSE
+171096,Montagut i Oix,Garrotxa,2026,TRUE,2016,2016,both,established,0.427,0.216,0.659,0.0437,0.0116,0.099,2,TRUE,TRUE
+171100,Mont-ras,Baix Empordà,2026,TRUE,2022,2022,both,established,0.28,0.102,0.518,0.0472,0.0145,0.1,2,TRUE,TRUE
+171117,Navata,Alt Empordà,2026,TRUE,2017,2017,both,established,0.426,0.174,0.713,0.0714,0.0203,0.159,1,TRUE,TRUE
+171122,Ogassa,Ripollès,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+171143,Olot,Garrotxa,2026,TRUE,2015,2015,both,established,0.279,0.184,0.385,0.0707,0.0448,0.102,24,FALSE,FALSE
+171156,Ordis,Alt Empordà,2026,TRUE,,,status,established,0.314,0.0817,0.633,0.0459,0.00725,0.128,0,TRUE,FALSE
+171169,Osor,Selva,2026,TRUE,,,status,established,0.276,0.0557,0.548,0.0352,0.00381,0.101,0,TRUE,FALSE
+171175,Palafrugell,Baix Empordà,2026,TRUE,2014,2014,both,established,0.197,0.12,0.291,0.0502,0.0297,0.076,22,FALSE,FALSE
+171181,Palamós,Baix Empordà,2026,TRUE,2014,2014,both,established,0.276,0.177,0.394,0.0725,0.0444,0.107,18,FALSE,FALSE
+171194,Palau de Santa Eulàlia,Alt Empordà,2026,TRUE,,,status,established,0.411,0.0982,0.797,0.0407,0.00415,0.136,0,TRUE,FALSE
+171208,Palau-saverdera,Alt Empordà,2026,TRUE,2015,2015,both,established,0.344,0.123,0.632,0.0403,0.0103,0.0943,1,TRUE,TRUE
+171215,Palau-sator,Baix Empordà,2026,TRUE,,,status,established,0.314,0.0668,0.667,0.0397,0.00502,0.116,0,TRUE,FALSE
+171236,Palol de Revardit,Pla de l'Estany,2026,TRUE,,,status,established,0.342,0.0761,0.712,0.0618,0.0074,0.187,0,TRUE,FALSE
+171241,Pals,Baix Empordà,2026,TRUE,2019,2019,both,established,0.377,0.237,0.535,0.0736,0.0421,0.115,9,TRUE,FALSE
+171254,Pardines,Ripollès,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+171267,Parlavà,Baix Empordà,2026,TRUE,,,status,established,0.521,0.208,0.84,0.0835,0.0199,0.211,0,TRUE,FALSE
+171289,Pau,Alt Empordà,2026,TRUE,,,status,established,0.366,0.099,0.702,0.0369,0.00639,0.0955,0,TRUE,FALSE
+171292,Pedret i Marzà,Alt Empordà,2026,TRUE,,,status,established,0.278,0.0521,0.63,0.0371,0.00426,0.116,0,TRUE,FALSE
+171306,la Pera,Baix Empordà,2026,TRUE,2018,2018,both,established,0.504,0.296,0.721,0.0967,0.0386,0.198,3,TRUE,FALSE
+171328,Peralada,Alt Empordà,2026,TRUE,2015,2015,both,established,0.172,0.0419,0.374,0.018,0.00378,0.0458,0,TRUE,FALSE
+171334,les Planes d'Hostoles,Garrotxa,2026,TRUE,2023,2023,both,established,0.393,0.175,0.635,0.0546,0.0144,0.125,1,TRUE,TRUE
+171349,Planoles,Ripollès,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+171352,Pont de Molins,Alt Empordà,2026,TRUE,,,status,established,0.3,0.0657,0.644,0.0498,0.00688,0.145,0,TRUE,FALSE
+171365,Pontós,Alt Empordà,2026,TRUE,,,status,established,0.348,0.0945,0.687,0.0461,0.00632,0.137,0,TRUE,FALSE
+171371,Porqueres,Pla de l'Estany,2026,TRUE,2020,2020,both,established,0.224,0.0933,0.392,0.0256,0.00906,0.0512,2,TRUE,TRUE
+171387,Portbou,Alt Empordà,2026,TRUE,,,status,established,0.365,0.0486,0.825,0.0718,0.00365,0.267,0,TRUE,FALSE
+171390,les Preses,Garrotxa,2026,TRUE,2023,2023,both,established,0.343,0.155,0.572,0.0838,0.0274,0.177,1,TRUE,TRUE
+171404,el Port de la Selva,Alt Empordà,2026,TRUE,2018,2018,both,established,0.242,0.0916,0.46,0.0164,0.00465,0.0374,1,TRUE,TRUE
+171411,Puigcerdà,Cerdanya,2026,TRUE,,,status,introduced,0.463,0.0866,0.881,0.165,0.0181,0.475,0,TRUE,FALSE
+171426,Quart,Gironès,2026,TRUE,2016,2016,both,established,0.275,0.13,0.454,0.0236,0.00877,0.0474,1,TRUE,TRUE
+171432,Rabós,Alt Empordà,2026,TRUE,,,status,established,0.294,0.0638,0.619,0.0291,0.00277,0.0901,0,TRUE,FALSE
+171447,Regencós,Baix Empordà,2026,TRUE,,,status,established,0.337,0.0728,0.675,0.0426,0.00524,0.119,0,TRUE,FALSE
+171450,Ribes de Freser,Ripollès,2026,TRUE,,,status,introduced,0.499,0.143,0.865,0.111,0.012,0.344,0,TRUE,FALSE
+171463,Riells i Viabrea,Selva,2026,TRUE,2016,2016,both,established,0.439,0.342,0.54,0.0649,0.0459,0.086,34,FALSE,FALSE
+171479,Ripoll,Ripollès,2026,TRUE,2019,2019,both,introduced,0.378,0.182,0.586,0.0645,0.021,0.133,3,TRUE,FALSE
+171485,Riudarenes,Selva,2026,TRUE,2015,2015,both,established,0.36,0.211,0.543,0.0429,0.02,0.0803,5,TRUE,FALSE
+171498,Riudaura,Garrotxa,2026,TRUE,,,status,established,0.434,0.12,0.8,0.0795,0.00983,0.255,0,TRUE,FALSE
+171501,Riudellots de la Selva,Selva,2026,TRUE,2023,2023,both,established,0.35,0.172,0.565,0.0959,0.0401,0.176,3,TRUE,TRUE
+171518,Riumors,Alt Empordà,2026,TRUE,,,status,established,0.306,0.0707,0.613,0.0298,0.00419,0.0833,0,TRUE,FALSE
+171523,Roses,Alt Empordà,2026,TRUE,2014,2014,both,established,0.312,0.192,0.462,0.0547,0.0312,0.0879,25,FALSE,FALSE
+171539,Rupià,Baix Empordà,2026,TRUE,2020,2020,both,established,0.924,0.843,0.977,0.432,0.244,0.658,9,TRUE,TRUE
+171544,Sales de Llierca,Garrotxa,2026,TRUE,,,status,established,0.429,0.128,0.763,0.0625,0.00777,0.183,0,TRUE,FALSE
+171557,Salt,Gironès,2026,TRUE,2014,2014,both,established,0.364,0.268,0.468,0.162,0.115,0.216,23,FALSE,FALSE
+171576,Sant Andreu Salou,Gironès,2026,TRUE,,,status,established,0.341,0.066,0.688,0.0577,0.0068,0.162,0,TRUE,FALSE
+171582,Sant Climent Sescebes,Alt Empordà,2026,TRUE,,,status,established,0.299,0.0539,0.643,0.0398,0.00342,0.125,0,TRUE,FALSE
+171595,Sant Feliu de Buixalleu,Selva,2026,TRUE,2014,2014,both,established,0.177,0.0877,0.303,0.0189,0.00796,0.0357,4,TRUE,FALSE
+171609,Sant Feliu de Guíxols,Baix Empordà,2026,TRUE,2015,2015,both,established,0.177,0.0953,0.282,0.0453,0.0239,0.0734,11,FALSE,FALSE
+171616,Sant Feliu de Pallerols,Garrotxa,2026,TRUE,2022,2022,both,established,0.492,0.264,0.725,0.0622,0.0207,0.137,2,TRUE,TRUE
+171621,Sant Ferriol,Garrotxa,2026,TRUE,,,status,established,0.406,0.138,0.726,0.0614,0.00991,0.172,0,TRUE,FALSE
+171637,Sant Gregori,Gironès,2026,TRUE,2015,2015,both,established,0.289,0.162,0.439,0.0299,0.0138,0.0528,4,TRUE,TRUE
+171642,Sant Hilari Sacalm,Selva,2026,TRUE,,,status,introduced,0.31,0.087,0.637,0.0413,0.00593,0.126,0,TRUE,FALSE
+171655,Sant Jaume de Llierca,Garrotxa,2026,TRUE,,,status,established,0.371,0.104,0.699,0.0875,0.0159,0.214,0,TRUE,FALSE
+171668,Sant Jordi Desvalls,Gironès,2026,TRUE,2017,2017,both,established,0.469,0.218,0.731,0.0735,0.0205,0.169,0,TRUE,FALSE
+171674,Sant Joan de les Abadesses,Ripollès,2026,TRUE,,,status,established,0.486,0.156,0.834,0.116,0.0152,0.329,0,TRUE,FALSE
+171680,Sant Joan de Mollet,Gironès,2026,TRUE,,,status,established,0.631,0.28,0.886,0.124,0.0291,0.289,0,TRUE,FALSE
+171693,Sant Julià de Ramis,Gironès,2026,TRUE,2018,2018,both,established,0.547,0.389,0.697,0.108,0.0617,0.169,5,TRUE,FALSE
+171707,Vallfogona de Ripollès,Ripollès,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+171714,Sant Llorenç de la Muga,Alt Empordà,2026,TRUE,,,status,established,0.439,0.128,0.785,0.0532,0.00537,0.164,0,TRUE,FALSE
+171729,Sant Martí de Llémena,Gironès,2026,TRUE,2015,2015,both,established,0.467,0.18,0.775,0.0528,0.0102,0.144,0,TRUE,FALSE
+171735,Sant Martí Vell,Gironès,2026,TRUE,,2026,both,established,0.499,0.185,0.794,0.0804,0.0135,0.198,1,TRUE,TRUE
+171740,Sant Miquel de Campmajor,Pla de l'Estany,2026,TRUE,,,status,established,0.352,0.0809,0.702,0.0579,0.00658,0.175,0,TRUE,FALSE
+171753,Sant Miquel de Fluvià,Alt Empordà,2026,TRUE,,,status,established,0.484,0.151,0.817,0.0705,0.0152,0.166,0,TRUE,FALSE
+171766,Sant Mori,Alt Empordà,2026,TRUE,,,status,established,0.357,0.0886,0.697,0.0477,0.00587,0.136,0,TRUE,FALSE
+171772,Sant Pau de Segúries,Ripollès,2026,TRUE,2026,2026,both,introduced,0.647,0.309,0.916,0.207,0.0413,0.504,1,TRUE,TRUE
+171788,Sant Pere Pescador,Alt Empordà,2026,TRUE,2015,2015,both,established,0.195,0.0862,0.356,0.0317,0.0124,0.0633,3,TRUE,TRUE
+171805,Santa Coloma de Farners,Selva,2026,TRUE,2014,2014,both,established,0.218,0.119,0.336,0.0226,0.011,0.0389,9,TRUE,FALSE
+171812,Santa Cristina d'Aro,Baix Empordà,2026,TRUE,2014,2014,both,established,0.299,0.183,0.414,0.0341,0.0195,0.0526,14,FALSE,FALSE
+171827,Santa Llogaia d'Àlguema,Alt Empordà,2026,TRUE,2023,2023,both,established,0.259,0.0728,0.54,0.0952,0.0228,0.227,1,TRUE,TRUE
+171833,Sant Aniol de Finestres,Garrotxa,2026,TRUE,,,status,established,0.396,0.116,0.733,0.0574,0.00815,0.174,0,TRUE,FALSE
+171848,Santa Pau,Garrotxa,2026,TRUE,2017,2017,both,established,0.657,0.455,0.825,0.139,0.0557,0.252,5,TRUE,FALSE
+171851,Sant Joan les Fonts,Garrotxa,2026,TRUE,2019,2019,both,established,0.414,0.216,0.625,0.074,0.0272,0.145,3,TRUE,FALSE
+171864,Sarrià de Ter,Gironès,2026,TRUE,2016,2016,both,established,0.288,0.145,0.473,0.0902,0.042,0.161,2,TRUE,TRUE
+171870,"Saus, Camallera i Llampaies",Alt Empordà,2026,TRUE,2015,2015,both,established,0.502,0.223,0.781,0.0806,0.0204,0.188,1,TRUE,TRUE
+171886,la Selva de Mar,Alt Empordà,2026,TRUE,,,status,established,0.354,0.0798,0.744,0.0272,0.00285,0.0894,0,TRUE,FALSE
+171899,la Cellera de Ter,Selva,2026,TRUE,2020,2020,both,established,0.298,0.138,0.495,0.0406,0.0144,0.0828,2,TRUE,TRUE
+171903,Serinyà,Pla de l'Estany,2026,TRUE,,,status,established,0.439,0.131,0.754,0.0653,0.00933,0.174,0,TRUE,FALSE
+171910,Serra de Daró,Baix Empordà,2026,TRUE,,,status,established,0.429,0.123,0.774,0.0565,0.00851,0.164,0,TRUE,FALSE
+171925,Setcases,Ripollès,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+171931,Sils,Selva,2026,TRUE,2017,2017,both,established,0.238,0.112,0.397,0.0357,0.0155,0.0646,2,TRUE,TRUE
+171946,Susqueda,Selva,2026,TRUE,,,status,established,0.291,0.0643,0.617,0.0305,0.00358,0.0978,0,TRUE,FALSE
+171959,la Tallada d'Empordà,Baix Empordà,2026,TRUE,2018,2018,both,established,0.603,0.379,0.824,0.115,0.0421,0.247,3,TRUE,TRUE
+171962,Terrades,Alt Empordà,2026,TRUE,,,status,established,0.397,0.102,0.749,0.0444,0.00468,0.139,0,TRUE,FALSE
+171978,Torrent,Baix Empordà,2026,TRUE,,,status,established,0.291,0.0709,0.612,0.0423,0.00697,0.117,0,TRUE,FALSE
+171984,Torroella de Fluvià,Alt Empordà,2026,TRUE,2020,2020,both,established,0.385,0.158,0.643,0.0395,0.0105,0.0893,2,TRUE,TRUE
+171997,Torroella de Montgrí,Baix Empordà,2026,TRUE,2015,2015,both,established,0.376,0.262,0.5,0.0521,0.0318,0.0783,28,FALSE,FALSE
+172001,Tortellà,Garrotxa,2026,TRUE,,,status,established,0.436,0.107,0.792,0.0687,0.00747,0.194,0,TRUE,FALSE
+172018,Toses,Ripollès,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+172023,Tossa de Mar,Selva,2026,TRUE,2014,2014,both,established,0.359,0.255,0.478,0.0425,0.0275,0.0623,17,FALSE,FALSE
+172039,Ultramort,Baix Empordà,2026,TRUE,,,status,established,0.469,0.138,0.827,0.0808,0.0134,0.229,0,TRUE,FALSE
+172044,Ullà,Baix Empordà,2026,TRUE,2025,2025,both,established,0.561,0.249,0.846,0.114,0.0266,0.267,1,TRUE,TRUE
+172057,Ullastret,Baix Empordà,2026,TRUE,,,status,established,0.377,0.119,0.69,0.0415,0.00713,0.111,0,TRUE,FALSE
+172060,Urús,Cerdanya,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+172076,la Vall d'en Bas,Garrotxa,2026,TRUE,2019,2019,both,established,0.418,0.212,0.662,0.0755,0.0243,0.164,3,TRUE,TRUE
+172082,la Vall de Bianya,Garrotxa,2026,TRUE,2015,2015,both,established,0.38,0.183,0.595,0.0599,0.0191,0.122,2,TRUE,TRUE
+172095,Vall-llobrega,Baix Empordà,2026,TRUE,2019,2019,both,established,0.276,0.0959,0.503,0.0488,0.0149,0.0983,1,TRUE,TRUE
+172109,Ventalló,Alt Empordà,2026,TRUE,,,status,established,0.323,0.0957,0.634,0.0374,0.00685,0.102,0,TRUE,FALSE
+172116,Verges,Baix Empordà,2026,TRUE,,,status,established,0.523,0.219,0.843,0.0761,0.0164,0.203,0,TRUE,FALSE
+172121,Vidrà,Osona,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+172137,Vidreres,Selva,2026,TRUE,2015,2015,both,established,0.342,0.218,0.469,0.0456,0.0265,0.0678,11,FALSE,FALSE
+172142,Vilabertran,Alt Empordà,2026,TRUE,,,status,established,0.301,0.0509,0.687,0.0692,0.00849,0.199,0,TRUE,FALSE
+172155,Vilablareix,Gironès,2026,TRUE,2014,2014,both,established,0.143,0.0642,0.26,0.039,0.017,0.0718,1,TRUE,TRUE
+172168,Viladasens,Gironès,2026,TRUE,,,status,established,0.496,0.185,0.794,0.0898,0.0149,0.235,0,TRUE,FALSE
+172174,Viladamat,Alt Empordà,2026,TRUE,,,status,established,0.428,0.11,0.786,0.0459,0.00576,0.139,0,TRUE,FALSE
+172180,Vilademuls,Pla de l'Estany,2026,TRUE,2021,2021,both,established,0.497,0.241,0.759,0.0867,0.0225,0.201,2,TRUE,TRUE
+172207,Viladrau,Osona,2026,TRUE,,,status,established,0.287,0.066,0.593,0.0368,0.00483,0.107,0,TRUE,FALSE
+172214,Vilafant,Alt Empordà,2026,TRUE,2016,2016,both,established,0.113,0.0417,0.225,0.0219,0.00785,0.0448,2,TRUE,TRUE
+172229,Vilaür,Alt Empordà,2026,TRUE,,,status,established,0.386,0.0916,0.74,0.0539,0.00621,0.168,0,TRUE,FALSE
+172235,Vilajuïga,Alt Empordà,2026,TRUE,2017,2017,both,established,0.643,0.418,0.836,0.12,0.0448,0.231,10,FALSE,TRUE
+172240,Vilallonga de Ter,Ripollès,2026,FALSE,,,,,,,,,,,,FALSE,FALSE
+172253,Vilamacolum,Alt Empordà,2026,TRUE,,,status,established,0.384,0.101,0.722,0.0389,0.00615,0.106,0,TRUE,FALSE
+172266,Vilamalla,Alt Empordà,2026,TRUE,2014,2014,both,established,0.35,0.131,0.626,0.112,0.0347,0.235,2,TRUE,TRUE
+172272,Vilamaniscle,Alt Empordà,2026,TRUE,,,status,established,0.4,0.0742,0.795,0.0383,0.00312,0.124,0,TRUE,FALSE
+172288,Vilanant,Alt Empordà,2026,TRUE,,,status,established,0.344,0.0733,0.718,0.0417,0.00442,0.133,0,TRUE,FALSE
+172305,Vila-sacra,Alt Empordà,2026,TRUE,,,status,established,0.258,0.0524,0.567,0.0395,0.00583,0.106,0,TRUE,FALSE
+172327,Vilopriu,Baix Empordà,2026,TRUE,2018,2018,both,established,0.591,0.332,0.821,0.0963,0.0286,0.212,2,TRUE,TRUE
+172333,Vilobí d'Onyar,Selva,2026,TRUE,,,status,established,0.257,0.0573,0.553,0.0378,0.00621,0.103,0,TRUE,FALSE
+172348,Biure,Alt Empordà,2026,TRUE,,,status,established,0.312,0.0772,0.644,0.0408,0.00512,0.122,0,TRUE,FALSE
+179011,"Cruïlles, Monells i Sant Sadurní de l'Heura",Baix Empordà,2026,TRUE,2015,2015,both,established,0.234,0.0647,0.491,0.0204,0.00376,0.0583,0,TRUE,FALSE
+179026,Forallac,Baix Empordà,2026,TRUE,2019,2019,both,established,0.238,0.101,0.438,0.0273,0.00902,0.0614,2,TRUE,TRUE
+179032,Sant Julià del Llor i Bonmatí,Selva,2026,TRUE,,,status,established,0.326,0.0927,0.623,0.041,0.00738,0.102,0,TRUE,FALSE

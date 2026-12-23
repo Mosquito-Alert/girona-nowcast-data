@@ -29,7 +29,7 @@ series.
 ## The files
 
 Everything is plain CSV or JSON, but for the map's image (PNG) and GeoTIFF. Dates are days in Girona. In `data/`,
-values are rounded to four significant digits (the presence model's to three); the archive keeps them as published.
+values are rounded to four significant digits (the probability of a report to three); the archive keeps them as published.
 
 | File | What it holds |
 |---|---|
@@ -48,11 +48,12 @@ values are rounded to four significant digits (the presence model's to three); t
 | `data/runs.csv` | One line for each morning's run: when it started and what it did. |
 | `data/latest.json` | The newest issue at a glance. |
 | `archive/as_issued/YYYY/MM/DD/` | Every morning's issue exactly as published, never revised: the new days of the series, the provisional days, the municipalities' and the weather cells' new days and provisional days (`series_municipalities.csv`, `series_cells.csv` and their `provisional_` files), the hourly forecast (`hourly_citywide.csv`, and `hourly_days.csv` with each day's sunrise, sunset and total), the run's record (the newest data of each source and the model's summary) and checksums (`SHA256SUMS`). On a morning when the weather record has not advanced, no day enters the series. |
-| `data/municipalities.csv` | Every municipality of the province of Girona, by its code (`muni`), with its name and comarca: whether the tiger mosquito is recorded there (`in_range`) and how (`confirmed_by`: `status`, in Mosquito Alert's map of the species' status by municipality; `reports`, by a confirmed report; `both`), its status in that map (`status`: established, introduced or reported), and the year of its first report confirmed by Mosquito Alert's experts (`first_year`) and by the experts or, with high confidence, the AI (`first_year_reports`); the presence model's index over the municipality's built-up areas (`index_mean`, with its 90% interval `index_q05`, `index_q95`) and over all of it (`index_all_mean`, `index_all_q05`, `index_all_q95`); the number of reports since 2018 (`reports`); and two flags, for a value that rests on fewer than 10 reports (`few_reports`) or on the reports of one or two participants (`few_participants`). A municipality where the tiger mosquito is not recorded has no value. Rewritten when the model is fitted again. |
+| `data/municipalities_YYYY.csv` | Every municipality of the province of Girona, by its code (`muni`), with its name and comarca and the year (`year`): whether the tiger mosquito is recorded there by the end of the year (`in_range`) and how (`confirmed_by`: `status`, in Mosquito Alert's map of the species' status by municipality; `reports`, by a confirmed report; `both`), its status in that map (`status`: established, introduced or reported), and the year of its first report confirmed by Mosquito Alert's experts (`first_year`) and by the experts or, with high confidence, the AI (`first_year_reports`); the probability of a report over the municipality's built-up areas, the mean over the year's days (`presence_mean`, with its 90% interval `presence_q05`, `presence_q95`), and over all of it (`presence_all_mean`, `presence_all_q05`, `presence_all_q95`); the number of reports since 2018 (`reports`); and two flags, for a value that rests on fewer than 10 reports (`few_reports`) or on the reports of one or two participants (`few_participants`). A municipality where the tiger mosquito is not recorded has no value. One file for each year since 2018, all rewritten when the model is fitted again. |
+| `data/municipalities.csv` | The newest year's file, the same as its `municipalities_YYYY.csv`. |
 | `data/geo/municipalities.geojson` | The municipalities' outlines, simplified by up to 50 m, with their codes and names (ICGC administrative divisions, CC BY 4.0). |
-| `data/map_100m_YYYY.png` | The 100 m map as the site draws it (Web Mercator); its bounds and colour scale are in `data/spatial.json`. |
-| `data/map_100m_YYYY.tif` | The 100 m map as a GeoTIFF (ETRS89 / UTM zone 31N): the presence model's index for each 100 m square of the province; no value where the tiger mosquito is not recorded. |
-| `data/spatial.json` | What the municipalities' and the map's files are: the day the model was fitted, the days averaged, the last day of the reports, the colour scale, the date of the species' status map, and the robustness checks. |
+| `data/map_100m_YYYY.png` | The 100 m map of each year since 2018 as the site draws it (Web Mercator), on one colour scale for every year; its bounds and colour scale are in `data/spatial.json`. |
+| `data/map_100m_YYYY.tif` | The 100 m map of each year since 2018 as a GeoTIFF (ETRS89 / UTM zone 31N): the probability of a report for each 100 m square, the mean over the year's days (band `presence_mean_YYYY`) of the province; no value where the tiger mosquito is not recorded. |
+| `data/spatial.json` | What the municipalities' and the maps' files are, for each year (`by_year`; the newest year also at the top): the day the model was fitted, the days averaged, the last day of the reports, the colour scales, the date of the species' status map where the year uses it, and the robustness checks. |
 
 Each day's estimate is kept as it was first published: later data do not revise it. That makes it possible to
 check the nowcasts against what happened with exactly what was known each morning.
@@ -65,13 +66,22 @@ Barcelona. Each year's own level is left out, as
 in the article, because it cannot be known while the season is in progress, and so are the differences between
 traps.
 
-**The presence model's index** (the municipalities and the 100 m map): a model built from the reports of Mosquito
-Alert's participants across Catalonia since 2018. Each report of the tiger mosquito, identified by the project's
-experts or, with high confidence, by its AI, is set against places and days drawn where participants are expected to
-be. The model weighs the land cover of each place and its municipality, and takes the course of the season from
-Barcelona's smart traps. The index compares places: the higher it is, the more readily the tiger mosquito is reported
-there for the number of participants expected. It is not the probability that the mosquito is present, nor a count of
-mosquitoes. The model is fitted again by hand for now; `data/spatial.json` gives its date.
+**The probability of a report** (the municipalities and the 100 m map, for each year since 2018): a model built from
+the reports of Mosquito Alert's participants across Catalonia since 2018. Each report of the tiger mosquito,
+identified by the project's experts or, with high confidence, by its AI, is set against places and days drawn where
+participants are expected to be. The model weighs the land cover of each place, its municipality and its comarca in
+each year, and takes the course of the season from Barcelona's smart traps. The result is the probability of a report:
+the probability that a tiger mosquito is reported through Mosquito Alert at a place on a given day, averaged over the
+year's days, for the same participation everywhere (the sampling effort held constant). The article and the Barcelona
+mosquito nowcast call it the probability of presence, in the sense of a presence in Mosquito Alert's records, and it
+is on the same scale; the files keep that name (`presence_*`). It is not the probability that there are any tiger
+mosquitoes at a place at all: every municipality with a value already has the species recorded, and the values compare
+how readily it is reported there. Its level is set as in the article's model, by the number of places without reports
+that each report is compared with: it is best used to compare places and years, not read as an exact chance. It is not
+a count of mosquitoes. A municipality has a value in a year where the tiger mosquito is recorded by the end of that
+year, by a confirmed report; from 2026, Mosquito Alert's map of the species' status by municipality counts too (the
+map does not say since when, so it counts only from its own year). As in the article, each year's overall level of
+reporting is left out. The model is fitted again by hand for now; `data/spatial.json` gives its date.
 
 ## Licence
 
@@ -79,7 +89,7 @@ The files are under the [Creative Commons Attribution 4.0 International](https:/
 licence (`LICENSE`). The model is fitted to the counts of Barcelona's smart traps. The weather behind the estimates
 is ERA5-Land, from the Copernicus Climate Change Service (the estimates contain modified Copernicus Climate Change
 Service information). The weather of the provisional days and of the hourly forecast is ECMWF's IFS model (ECMWF,
-CC BY 4.0), from [Open-Meteo](https://open-meteo.com/) (CC BY 4.0). The presence model uses the reports of
+CC BY 4.0), from [Open-Meteo](https://open-meteo.com/) (CC BY 4.0). The probability of a report uses the reports of
 [Mosquito Alert](https://www.mosquitoalert.com/)'s participants and Mosquito Alert's map of the species' status by
 municipality; the land cover and the municipalities' outlines are those of the Institut Cartogràfic i Geològic de
 Catalunya (CC BY 4.0).
