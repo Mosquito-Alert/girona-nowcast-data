@@ -1,4 +1,5 @@
 started,outcome,days,first_day,last_day,note
+2026-12-25 09:04,issued,2,2026-12-17,2026-12-18,""
 2026-12-24 08:54,issued,0,,,weather cells: the records end on different days (2026-12-16 to 2026-12-17); the as-of date is the first
 2026-12-23 09:00,issued,1,2026-12-16,2026-12-16,""
 2026-12-22 08:55,issued,0,,,municipalities and weather cells: series issued from 2025-01-01 to 2026-12-15 (714 days)

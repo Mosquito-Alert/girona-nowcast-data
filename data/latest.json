@@ -2,84 +2,84 @@
   "region": "girona",
   "tier": "T1",
   "measures": ["smart_trap_catch"],
-  "issue_date": "2026-12-24",
-  "last_day": "2026-12-16",
+  "issue_date": "2026-12-25",
+  "last_day": "2026-12-18",
   "years": [2025, 2026],
   "inputs": {
-    "weather": "2026-12-16",
-    "smart_traps": "2026-12-19"
+    "weather": "2026-12-18",
+    "smart_traps": "2026-12-20"
   },
   "city": {
-    "date": "2026-12-24",
-    "smart_trap_catch_mean": 0.0201,
-    "smart_trap_catch_q05": 0.01059,
-    "smart_trap_catch_q95": 0.03306
+    "date": "2026-12-25",
+    "smart_trap_catch_mean": 0.04442,
+    "smart_trap_catch_q05": 0.02366,
+    "smart_trap_catch_q95": 0.07905
   },
   "provisional": {
-    "first_day": "2026-12-17",
-    "last_day": "2026-12-24",
-    "days": 8,
+    "first_day": "2026-12-19",
+    "last_day": "2026-12-25",
+    "days": 7,
     "weather": "ECMWF IFS (Open-Meteo), corrected towards the weather record"
   },
   "hourly": {
-    "first_hour_utc": "2026-12-23T23:00Z",
-    "last_hour_utc": "2026-12-30T22:00Z",
+    "first_hour_utc": "2026-12-24T23:00Z",
+    "last_hour_utc": "2026-12-31T22:00Z",
     "days": [
-      {
-        "date": "2026-12-24",
-        "sunrise_utc": "2026-12-24T07:16Z",
-        "sunset_utc": "2026-12-24T16:22Z",
-        "smart_trap_catch_mean": 0.02012,
-        "smart_trap_catch_q05": 0.0106,
-        "smart_trap_catch_q95": 0.03309
-      },
       {
         "date": "2026-12-25",
         "sunrise_utc": "2026-12-25T07:16Z",
         "sunset_utc": "2026-12-25T16:23Z",
-        "smart_trap_catch_mean": 0.04436,
-        "smart_trap_catch_q05": 0.02331,
-        "smart_trap_catch_q95": 0.07563
+        "smart_trap_catch_mean": 0.04438,
+        "smart_trap_catch_q05": 0.02364,
+        "smart_trap_catch_q95": 0.07898
       },
       {
         "date": "2026-12-26",
         "sunrise_utc": "2026-12-26T07:16Z",
         "sunset_utc": "2026-12-26T16:24Z",
-        "smart_trap_catch_mean": 0.01651,
-        "smart_trap_catch_q05": 0.008806,
-        "smart_trap_catch_q95": 0.0282
+        "smart_trap_catch_mean": 0.0165,
+        "smart_trap_catch_q05": 0.009587,
+        "smart_trap_catch_q95": 0.0302
       },
       {
         "date": "2026-12-27",
         "sunrise_utc": "2026-12-27T07:17Z",
         "sunset_utc": "2026-12-27T16:24Z",
-        "smart_trap_catch_mean": 0.006596,
-        "smart_trap_catch_q05": 0.003602,
-        "smart_trap_catch_q95": 0.01146
+        "smart_trap_catch_mean": 0.008795,
+        "smart_trap_catch_q05": 0.005258,
+        "smart_trap_catch_q95": 0.01661
       },
       {
         "date": "2026-12-28",
         "sunrise_utc": "2026-12-28T07:17Z",
         "sunset_utc": "2026-12-28T16:25Z",
-        "smart_trap_catch_mean": 0.008964,
-        "smart_trap_catch_q05": 0.005006,
-        "smart_trap_catch_q95": 0.01553
+        "smart_trap_catch_mean": 0.01207,
+        "smart_trap_catch_q05": 0.006964,
+        "smart_trap_catch_q95": 0.02184
       },
       {
         "date": "2026-12-29",
         "sunrise_utc": "2026-12-29T07:17Z",
         "sunset_utc": "2026-12-29T16:26Z",
-        "smart_trap_catch_mean": 0.008281,
-        "smart_trap_catch_q05": 0.00452,
-        "smart_trap_catch_q95": 0.01417
+        "smart_trap_catch_mean": 0.00934,
+        "smart_trap_catch_q05": 0.00561,
+        "smart_trap_catch_q95": 0.01758
       },
       {
         "date": "2026-12-30",
         "sunrise_utc": "2026-12-30T07:17Z",
         "sunset_utc": "2026-12-30T16:26Z",
-        "smart_trap_catch_mean": 0.003207,
-        "smart_trap_catch_q05": 0.001498,
-        "smart_trap_catch_q95": 0.006133
+        "smart_trap_catch_mean": 0.00823,
+        "smart_trap_catch_q05": 0.004969,
+        "smart_trap_catch_q95": 0.01554
+      },
+      {
+        "date": "2026-12-31",
+        "sunrise_utc": "2026-12-31T07:17Z",
+        "sunset_utc": "2026-12-31T16:27Z",
+        "smart_trap_catch_mean": 0.004707,
+        "smart_trap_catch_q05": 0.00284,
+        "smart_trap_catch_q95": 0.009066
       }
     ],
     "measure": "expected catch of one smart trap per hour"

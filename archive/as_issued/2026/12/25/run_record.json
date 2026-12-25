@@ -1,0 +1,48 @@
+{
+  "region": "girona",
+  "tier": "T1",
+  "issue_date": "2026-12-25",
+  "asof": "2026-12-18",
+  "started": "2026-12-25 08:04:18",
+  "inputs": {
+    "weather": "2026-12-18",
+    "smart_traps": "2026-12-20"
+  },
+  "weather": {
+    "source": "ERA5-Land (Copernicus Climate Data Store, point time series) at the 83 weather cells of the series: 2 m temperature and dewpoint, 10 m wind; ECMWF IFS (Open-Meteo) at each cell for the provisional days and the hours",
+    "points": null,
+    "cells": 83,
+    "last_hour_utc": "2026-12-18 23:00",
+    "correction": {
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-18"
+    },
+    "forecast_overlap": {
+      "hours": 48,
+      "t": 0,
+      "d": 0,
+      "w": 0
+    }
+  },
+  "devices": "Barcelona's smart traps (the model of Barcelona's daily run)",
+  "model": {
+    "type": "barcelona",
+    "source": {
+      "read_from": "the daily run's store",
+      "fitted": "2026-12-25",
+      "last_trap_day": "2026-12-20"
+    },
+    "trap_hours": null,
+    "devices": null,
+    "nb_size": 1.31829405594438,
+    "fixed": {
+      "(Intercept)": -6.46,
+      "wind_z": -0.1017,
+      "rh_dm_z": -0.1028,
+      "rh_monthly_z": 0.261
+    }
+  },
+  "new_dates": ["2026-12-17", "2026-12-18"],
+  "draws": 200,
+  "notes": []
+}
