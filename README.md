@@ -70,7 +70,9 @@ traps.
 the reports of Mosquito Alert's participants across Catalonia since 2018. Each report of the tiger mosquito,
 identified by the project's experts or, with high confidence, by its AI, is set against places and days drawn where
 participants are expected to be. The model weighs the land cover of each place, its municipality and its comarca in
-each year, and takes the course of the season from Barcelona's smart traps. The result is the probability of a report:
+each year, and takes temporal information from smart traps located in Barcelona by modeling these traps' catches as a
+function of weather and time, and making predictions from this model using Girona weather. The result is the probability
+of a report:
 the probability that a tiger mosquito is reported through Mosquito Alert at a place on a given day, averaged over the
 year's days, for the same participation everywhere (the sampling effort held constant). The article and the Barcelona
 mosquito nowcast call it the probability of presence, in the sense of a presence in Mosquito Alert's records, and it
