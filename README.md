@@ -11,8 +11,7 @@ still being built, and the files below may change.
 The estimates come from the smart-trap model of the article *Nowcasting, Hindcasting, and Forecasting Urban Vector
 Mosquitoes for Public Health Decision-Making* (Palmer et al., submitted), developed for the
 [Barcelona mosquito nowcast](https://labs.mosquitoalert.com/barcelona-nowcast/). The model is fitted every morning to
-smart traps located in Barcelona municipality and Girona province, each trap with the weather of its own place (until 28 December
-2026, to smart traps located in Barcelona municipality only). The model is run here hour by hour at each ERA5-Land weather cell under the
+smart traps located in Barcelona municipality and Girona province, each trap with the weather of its own place. The model is run here hour by hour at each ERA5-Land weather cell under the
 province's built-up areas (squares of 0.1°, about 10 km across), with the cell's weather record and sunrise and
 sunset. The province's estimate is the cells' average weighted by the province's built-up area in each (from the
 land cover map of the Institut Cartogràfic i Geològic de Catalunya, 2024; a cell that ERA5-Land counts as sea gives
@@ -20,7 +19,8 @@ its built-up area to the nearest land cell), taken draw by draw over the model's
 is the province's. Each municipality's estimate is the same average over the municipality's own built-up areas, and
 each weather cell's is the model with that cell's weather alone: from place to place they change only with the weather.
 The series was re-issued from 1 January 2025 when the province's cells replaced the weather of
-Girona city alone (`data/runs.csv` says so); the municipalities' and the cells' series were added in December 2026, their
+Girona city alone, and issued again on 29 December 2026, from 1 January 2025, when smart traps located in Girona province joined the
+model, fitted until then to smart traps located in Barcelona municipality only (`data/runs.csv` says so); the municipalities' and the cells' series were added in December 2026, their
 first issue estimating every day from 1 January 2025. The estimates end about six days before the day they are published, as the weather
 record does. The days after that, up to the day of publication, are given as provisional estimates, made with the
 weather of ECMWF's operational forecast model (IFS) at each cell, adjusted to ERA5-Land (for the day of publication
@@ -48,7 +48,7 @@ values are rounded to four significant digits (the probability of a report to th
 | `data/check_trap.json` | What the check holds: the trap's place in each language, its weather cell, its level against the model's average smart trap with its 95% interval, the weeks, the catch and the Spearman correlation of each year, the days counted, and the day the trap joined the model (`in_model_since`). |
 | `data/runs.csv` | One line for each morning's run: when it started and what it did. |
 | `data/latest.json` | The newest issue at a glance. |
-| `archive/as_issued/YYYY/MM/DD/` | Every morning's issue exactly as published, never revised: the new days of the series, the provisional days, the municipalities' and the weather cells' new days and provisional days (`series_municipalities.csv`, `series_cells.csv` and their `provisional_` files), the hourly forecast (`hourly_citywide.csv`, and `hourly_days.csv` with each day's sunrise, sunset and total), the run's record (the newest data of each source and the model's summary) and checksums (`SHA256SUMS`). On a morning when the weather record has not advanced, no day enters the series. |
+| `archive/as_issued/YYYY/MM/DD/` | Every morning's issue since the re-issue of 29 December 2026, exactly as published, never revised (the issues before it are in the repository's history): the new days of the series, the provisional days, the municipalities' and the weather cells' new days and provisional days (`series_municipalities.csv`, `series_cells.csv` and their `provisional_` files), the hourly forecast (`hourly_citywide.csv`, and `hourly_days.csv` with each day's sunrise, sunset and total), the run's record (the newest data of each source and the model's summary) and checksums (`SHA256SUMS`). On a morning when the weather record has not advanced, no day enters the series. |
 | `data/municipalities_YYYY.csv` | Every municipality of the province of Girona, by its code (`muni`), with its name and comarca and the year (`year`): whether the tiger mosquito is recorded there by the end of the year (`in_range`) and how (`confirmed_by`: `status`, in Mosquito Alert's map of the species' status by municipality; `reports`, by a confirmed report; `both`), its status in that map (`status`: established, introduced or reported), and the year of its first report confirmed by Mosquito Alert's experts (`first_year`) and by the experts or, with high confidence, the AI (`first_year_reports`); the probability of a report over the municipality's built-up areas, the mean over the year's days (`presence_mean`, with its 90% interval `presence_q05`, `presence_q95`), and over all of it (`presence_all_mean`, `presence_all_q05`, `presence_all_q95`); the number of reports since 2018 (`reports`); and two flags, for a value that rests on fewer than 10 reports (`few_reports`) or on the reports of one or two participants (`few_participants`). A municipality where the tiger mosquito is not recorded has no value. One file for each year since 2018, all rewritten when the model is fitted again. |
 | `data/municipalities.csv` | The newest year's file, the same as its `municipalities_YYYY.csv`. |
 | `data/geo/municipalities.geojson` | The municipalities' outlines, simplified by up to 50 m, with their codes and names (ICGC administrative divisions, CC BY 4.0). |

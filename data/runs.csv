@@ -1,10 +1,2 @@
 started,outcome,days,first_day,last_day,note
-2026-12-29 08:37,issued,1,2026-12-22,2026-12-22,""
-2026-12-28 08:58,issued,2,2026-12-20,2026-12-21,""
-2026-12-27 09:22,issued,0,,,weather cells: the records end on different days (2026-12-19 to 2026-12-20); the as-of date is the first
-2026-12-26 09:03,issued,1,2026-12-19,2026-12-19,""
-2026-12-25 09:04,issued,2,2026-12-17,2026-12-18,""
-2026-12-24 08:54,issued,0,,,weather cells: the records end on different days (2026-12-16 to 2026-12-17); the as-of date is the first
-2026-12-23 09:00,issued,1,2026-12-16,2026-12-16,""
-2026-12-22 08:55,issued,0,,,municipalities and weather cells: series issued from 2025-01-01 to 2026-12-15 (714 days)
-2026-12-21 10:00,issued,714,2025-01-01,2026-12-15,"Re-issued from 1 January 2025 for the whole province: Barcelona's smart-trap model at each of the province's weather cells, averaged over the built-up area in each, in place of the weather of Girona city alone."
+2026-12-29 14:37,issued,721,2025-01-01,2026-12-22,"Re-issued from 1 January 2025 with the smart-trap model fitted to smart traps located in Barcelona municipality and Girona province, in place of the model fitted to smart traps located in Barcelona municipality only."

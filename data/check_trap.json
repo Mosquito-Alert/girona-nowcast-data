@@ -8,15 +8,15 @@
   "cell": "pfa2955fca13e",
   "cell_lat": 41.7,
   "cell_lon": 2.8,
-  "level": 2.42,
-  "level_q025": 2.14,
-  "level_q975": 2.74,
+  "level": 2.14,
+  "level_q025": 1.9,
+  "level_q975": 2.42,
   "fit": "negative binomial",
   "years": {
     "2026": {
       "weeks": 47,
       "caught": 379,
-      "rho": 0.879
+      "rho": 0.899
     }
   },
   "first_day": "2026-01-17",
