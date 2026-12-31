@@ -1,0 +1,78 @@
+{
+  "region": "girona",
+  "tier": "T1",
+  "issue_date": "2026-12-31",
+  "asof": "2026-12-24",
+  "started": "2026-12-31 07:42:59",
+  "inputs": {
+    "weather": "2026-12-24",
+    "smart_traps": "2026-12-26"
+  },
+  "weather": {
+    "source": "ERA5-Land (Copernicus Climate Data Store, point time series) at the 83 weather cells of the series: 2 m temperature and dewpoint, 10 m wind; ECMWF IFS (Open-Meteo) at each cell for the provisional days and the hours",
+    "points": null,
+    "cells": 83,
+    "last_hour_utc": "2026-12-24 23:00",
+    "correction": {
+      "first_day": "2026-12-11",
+      "last_day": "2026-12-24"
+    },
+    "forecast_overlap": {
+      "hours": 48,
+      "t": 0,
+      "d": 0,
+      "w": 0
+    }
+  },
+  "devices": "Smart traps located in Barcelona municipality and Girona province (a model fitted to them each morning)",
+  "model": {
+    "type": "barcelona",
+    "source": {
+      "read_from": "the file of the model with the traps of girona_province",
+      "fitted": "2026-12-31",
+      "last_trap_day": "2026-12-26",
+      "where": "Barcelona municipality and Girona province",
+      "traps": [
+        {
+          "device": "Marimurtra",
+          "cell": "pfa2955fca13e",
+          "days": 332,
+          "first": "2026-01-17",
+          "last": "2026-12-14",
+          "hours": 7968,
+          "aedes_females": 379
+        },
+        {
+          "device": "Cortalet PNAE (Blanes)",
+          "cell": "pc2d7aa0585fb",
+          "days": 587,
+          "first": "2021-07-06",
+          "last": "2025-12-20",
+          "hours": 14088,
+          "aedes_females": 692
+        },
+        {
+          "device": "Cortalet PNAE (Aiguamolls)",
+          "cell": "p513a453f9893",
+          "days": 261,
+          "first": "2023-09-06",
+          "last": "2024-05-23",
+          "hours": 6264,
+          "aedes_females": 140
+        }
+      ]
+    },
+    "trap_hours": null,
+    "devices": null,
+    "nb_size": 1.26800180929654,
+    "fixed": {
+      "(Intercept)": -6.434,
+      "wind_z": -0.08493,
+      "rh_dm_z": -0.0901,
+      "rh_monthly_z": 0.251
+    }
+  },
+  "new_dates": "2026-12-24",
+  "draws": 200,
+  "notes": []
+}
