@@ -5,10 +5,10 @@
   "measure": "smart_trap_catch",
   "years": [2025, 2026],
   "first_day": "2025-01-01",
-  "last_day": "2026-12-24",
-  "provisional": ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31"],
+  "last_day": "2026-12-25",
+  "provisional": ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01"],
   "model": "barcelona",
-  "issue_date": "2026-12-31",
-  "asof": "2026-12-24",
+  "issue_date": "2027-01-01",
+  "asof": "2026-12-25",
   "held": "an hour's temperature beyond those the model was fitted on, taken at its nearest"
 }
